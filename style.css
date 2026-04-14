@@ -1,0 +1,26 @@
+body{
+    font-size:Arial;
+    margin:0;
+
+}
+header{
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+nav{
+    background: #b1c929;
+    padding: 10px;
+    text-align: center;
+}
+section{
+    padding: 20px;
+
+}
+
+button{
+    margin: 20px;
+    padding: 10px;
+    color: rgb(4, 0, 255);
+}
